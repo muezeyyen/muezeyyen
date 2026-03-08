@@ -1,5 +1,16 @@
-## Hi there 👋
+## Hi, I'm Müzeyyen
 
+Frontend Developer
+
+Technologies:
+- HTML
+- CSS
+- JavaScript
+
+Projects:
+- Hamburg Travel Guide
+- To-do List
+- Portfolio
 <!--
 **muezeyyen/muezeyyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
